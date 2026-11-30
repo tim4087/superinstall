@@ -32,7 +32,7 @@ catalogs — and you can add your own sources.
 ## Install
 
 ```bash
-git clone <REPO_URL> && cd superinstall
+git clone https://github.com/tim4087/superinstall.git && cd superinstall
 ./install.sh
 ```
 

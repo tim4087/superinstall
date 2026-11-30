@@ -50,7 +50,7 @@
 ## Установка
 
 ```bash
-git clone https://github.com/ superinstall && cd superinstall
+git clone https://github.com/tim4087/superinstall.git && cd superinstall
 ./install.sh
 ```
 

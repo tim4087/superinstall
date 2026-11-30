@@ -1,9 +1,9 @@
 #!/bin/bash
 # SuperInstall — установка одним скриптом (Linux)
-# Использование:  ./install.sh [https://github.com/ВНИК/superinstall]
+# Использование:  ./install.sh [https://github.com/tim4087/superinstall]
 set -e
 
-REPO_URL="${1:-https://github.com/superinstall-app/superinstall}"
+REPO_URL="${1:-https://github.com/tim4087/superinstall}"
 DEST="$HOME/.local/share/superinstall/repo"
 
 # проверки зависимостей
